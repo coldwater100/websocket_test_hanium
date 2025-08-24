@@ -1,6 +1,6 @@
 # rest_client.py
 import requests
-from config import BASE_URL
+from .config import BASE_URL
 
 def test_get():
     r = requests.get(f"{BASE_URL}/hello")
